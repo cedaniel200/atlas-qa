@@ -10,6 +10,6 @@
     "quality-research",
     "performance-testing"
   ],
-  "packs": [],
+  "packs": ["ai-eval"],
   "contract": "contract/qa.md"
 }
