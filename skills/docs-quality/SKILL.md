@@ -22,12 +22,12 @@ Do not use to design cases, set thresholds or write code.
 
 | Document | Content |
 |---|---|
-| `docs/test-strategy.md` | Objective, scope, levels, types, approach, risks, metrics, entry and exit criteria |
-| `docs/test-plan.md` | Activities, roles, dependencies, resources, available schedule, risks, deliverables |
-| `docs/test-cases.md` | Catalogue with state, identifier, requirement, priority, preconditions, data, steps and expected result |
-| `docs/traceability-matrix.md` | Requirement → criterion → data → case → run/evidence → finding |
-| `docs/certification-report.md` | Scope, version, environment, exit criteria, summary, open defects, exceptions, evidence and decision |
-| `docs/findings-log.md` | Chronological log of defects, blockers, discrepancies and decisions |
+| `{{DOCS_PATH}}/test-strategy.md` | Objective, scope, levels, types, approach, risks, metrics, entry and exit criteria |
+| `{{DOCS_PATH}}/test-plan.md` | Activities, roles, dependencies, resources, available schedule, risks, deliverables |
+| `{{DOCS_PATH}}/test-cases.md` | Catalogue with state, identifier, requirement, priority, preconditions, data, steps and expected result |
+| `{{DOCS_PATH}}/traceability-matrix.md` | Requirement → criterion → data → case → run/evidence → finding |
+| `{{DOCS_PATH}}/certification-report.md` | Scope, version, environment, exit criteria, summary, open defects, exceptions, evidence and decision |
+| `{{DOCS_PATH}}/findings-log.md` | Chronological log of defects, blockers, discrepancies and decisions |
 
 Adapt names to the repository's existing structure; do not duplicate documents.
 
