@@ -1,0 +1,8 @@
+{
+  "id": "ai-eval",
+  "version": "0.1.0",
+  "requires": ["qa"],
+  "roles": ["eval-analyst"],
+  "skills": ["ai-triage", "eval-design"],
+  "contract": "contract.md"
+}

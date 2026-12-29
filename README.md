@@ -15,7 +15,7 @@ bundle.json          metadatos del bundle: id, dependencias, roles y skills
 contract/qa.md       fragmento del contrato base (no es un AGENTS.md propio)
 roles/               procedimiento de cada rol exclusivo de este bundle
 skills/              técnicas, cargadas por el rol que las necesite
-packs/               especializaciones opcionales (ai-eval, pendiente)
+packs/               especializaciones opcionales (ai-eval)
 ```
 
 `bundle.json` declara `requires: ["core"]`. Los roles compartidos (`analyst`, `researcher`, `reviewer`,
@@ -53,6 +53,12 @@ Aplicado a este bundle:
 | `test-analyst` | `roles/test-analyst.md` | Estrategia, plan, casos, datos y trazabilidad | `artifacts/analysis/` |
 | `test-automation` | `roles/test-automation.md` | Automatizabilidad, arquitectura y código de pruebas | área de pruebas del proyecto |
 
+## Packs
+
+| Pack | Ruta | Cuándo |
+|---|---|---|
+| `ai-eval` | `packs/ai-eval/` | Sistemas RAG o agénticos; exige triaje antes de cualquier métrica. |
+
 ## Skill Registry
 
 > Los disparadores pueden estar en cualquier idioma; cada skill declara ejemplos en su `description`.
@@ -86,9 +92,9 @@ El detalle está en `contract/qa.md`.
 
 - **`atlas-core`**: el bundle `core` con el contrato base y los seis roles compartidos. Hoy vive dentro de
   `atlas-dev`; se separa cuando el motor ya esté publicado, para no duplicar la migración.
-- **Pack `ai-eval`**: certificación de sistemas RAG y agénticos. Mismo flujo, técnicas distintas: conjunto
-  de evaluación, rúbricas, baselines de puntuación y umbrales estadísticos. Necesita su propio rol de
-  análisis porque el modelo de aceptación no es pasa/no pasa.
+- **Enganche del pack `ai-eval`**: el pack está implementado en `packs/ai-eval/` con rol, skills y
+  contrato; el motor lo activará en 0.6.1. Mismo flujo, técnicas distintas: conjunto de evaluación,
+  rúbricas, baselines de puntuación y umbrales estadísticos.
 - **Templates**: plan, casos, matriz e informe, enlazados desde las skills.
 
 ## Enlaces

@@ -15,7 +15,7 @@ bundle.json          bundle metadata: id, dependencies, roles and skills
 contract/qa.md       fragment of the base contract (not an AGENTS.md of its own)
 roles/               procedure for each role exclusive to this bundle
 skills/              techniques, loaded by whichever role needs them
-packs/               optional specializations (ai-eval, pending)
+packs/               optional specializations (ai-eval)
 ```
 
 `bundle.json` declares `requires: ["core"]`. Shared roles (`analyst`, `researcher`, `reviewer`,
@@ -53,6 +53,12 @@ Applied to this bundle:
 | `test-analyst` | `roles/test-analyst.md` | Strategy, plan, cases, data and traceability | `artifacts/analysis/` |
 | `test-automation` | `roles/test-automation.md` | Automatability, architecture and test code | the project's test area |
 
+## Packs
+
+| Pack | Path | When |
+|---|---|---|
+| `ai-eval` | `packs/ai-eval/` | RAG or agentic systems; it requires triage before any metric. |
+
 ## Skill Registry
 
 > Triggers can be expressed in any language; each skill declares examples in its `description`.
@@ -86,9 +92,9 @@ Details in `contract/qa.md`.
 
 - **`atlas-core`**: the `core` bundle with the base contract and the six shared roles. It lives inside
   `atlas-dev` today; it is split out once the engine is published, to avoid duplicating the migration.
-- **`ai-eval` pack**: certification of RAG and agentic systems. Same flow, different techniques:
-  evaluation set, rubrics, score baselines and statistical thresholds. It needs its own analysis role
-  because the acceptance model is not pass/fail.
+- **`ai-eval` pack wiring**: the pack is implemented in `packs/ai-eval/` with a role, skills and a
+  contract; the engine activates it in 0.6.1. Same flow, different techniques: evaluation set, rubrics,
+  score baselines and statistical thresholds.
 - **Templates**: plan, cases, matrix and report, linked from the skills.
 
 ## Links
